@@ -1,4 +1,4 @@
-<img src="assets/wantdock-logo.svg" alt="WantDock" width="240">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wantdock-logo-dark.svg"><img src="assets/wantdock-logo.svg" alt="WantDock" width="240"></picture>
 
 # WantDock
 
@@ -35,7 +35,7 @@ WantDock 是開放商務互通框架，讓獨立應用透過共同規格交換�
 
 [Roastio](https://roastio.app/) 是第一個獨立營運的參考應用，用真實咖啡烘焙流程驗證共用架構。
 
-這份文件提供框架總覽；其他技術規格、實作及其授權將依各自的發布內容提供。
+這份文件提供框架總覽；其他技術規格與實作將依各自的發布內容提供。
 
 [wantdock.io](https://wantdock.io/)
 
