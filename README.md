@@ -1,3 +1,5 @@
+<img src="assets/wantdock-logo.svg" alt="WantDock" width="240">
+
 # WantDock
 
 > 讓交易資料跟著人，不被平台綁定。
@@ -10,6 +12,8 @@ WantDock 是開放商務互通框架，讓獨立應用透過共同規格交換�
 ```
 
 ## 三層架構
+
+![WantDock 三層架構](assets/framework-layers.svg)
 
 | 層次 | 責任 |
 | --- | --- |
