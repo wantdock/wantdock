@@ -38,3 +38,7 @@ WantDock 是開放商務互通框架，讓獨立應用透過共同規格交換�
 這份文件提供框架總覽；其他技術規格、實作及其授權將依各自的發布內容提供。
 
 [wantdock.io](https://wantdock.io/)
+
+## 授權 / License
+
+公開發布的 WantDock 自有規格、文件及程式採用 [Apache License 2.0](LICENSE)（Apache-2.0）。WantDock 名稱、品牌標誌及商標不包含在此授權中；第三方內容依其原有授權。
