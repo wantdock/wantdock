@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="677" viewBox="0 0 960 677" role="img" aria-labelledby="title desc">
-<title id="title">WantDock 架構藍圖</title><desc id="desc">三層架構：共同協定、無 UI 商務核心與開放能力介面、Web 共用元件、獨立應用（WantDock App、Roastio、Web、iOS、Android）。外部銷售通路提供選配 Offer 與 Order 串接介面。基礎能力涵蓋本機、區域網路、雲端、P2P；身分認證、傳輸、儲存、金流可替換。</desc><rect width="960" height="677" rx="24" fill="#fff"/><g font-family="system-ui, PingFang TC, sans-serif" fill="#282d40">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="697" viewBox="0 0 960 697" role="img" aria-labelledby="title desc">
+<title id="title">WantDock 架構藍圖</title><desc id="desc">三層架構：共同協定、無 UI 商務核心與開放能力介面、Web 共用元件、獨立應用（WantDock App、Roastio、Web、iOS、Android）。外部銷售通路與電子發票是選配介面。使用方式可選本機、區域網路、雲端、P2P，由店家選，可以搭配；背後的身分認證、傳輸、儲存、金流可各自替換。</desc><rect width="960" height="697" rx="24" fill="#fff"/><g font-family="system-ui, PingFang TC, sans-serif" fill="#282d40">
 <rect x="24" y="24" width="912" height="133" rx="16" fill="#f7f8fa" stroke="#e5e8ed" />
 <text x="48" y="51" font-size="12" fill="#137d84" text-anchor="start"  letter-spacing="2">03 · APPLICATIONS</text>
 <text x="48" y="82" font-size="23" fill="#282d40" text-anchor="start" font-weight="700" >獨立應用</text>
@@ -12,7 +12,7 @@
 <text x="760.0" y="80" font-size="16" fill="#282d40" text-anchor="middle"  >產業應用 · 個人交易</text>
 <text x="288" y="135" font-size="14" fill="#137d84" font-weight="700">平台自由選擇</text>
 <text x="435" y="135" font-size="14" fill="#282d40">Web · iOS · Android</text>
-<g transform="translate(0 31)"><rect x="24" y="144" width="912" height="362" rx="16" fill="#f7f3ff" stroke="#dfd3fa" />
+<g transform="translate(0 31)"><rect x="24" y="144" width="912" height="382" rx="16" fill="#f7f3ff" stroke="#dfd3fa" />
 <text x="48" y="171" font-size="12" fill="#6647bf" text-anchor="start"  letter-spacing="2">02 · MODULES</text>
 <text x="48" y="202" font-size="23" fill="#282d40" text-anchor="start" font-weight="700" >共用模組</text>
 <text x="48" y="225" font-size="13" fill="#596173" text-anchor="start"  >開放契約 · 可選實作</text>
@@ -42,25 +42,32 @@
 <rect x="288" y="260" width="624" height="29" rx="7" fill="#fff" stroke="#e0d6f7"/>
 <text x="301" y="280" font-size="13" fill="#6647bf" font-weight="700">Web 共用 UI</text>
 <text x="899" y="280" font-size="12" fill="#596173" text-anchor="end">原生或其他介面可自行實作</text>
-<rect x="288" y="298" width="624" height="60" rx="9" fill="#fff" stroke="#b9a7e8" stroke-dasharray="4 3"/>
+<rect x="288" y="298" width="308" height="60" rx="9" fill="#fff" stroke="#b9a7e8" stroke-dasharray="4 3"/>
 <text x="301" y="320" font-size="14" fill="#6647bf" font-weight="700">外部銷售通路</text>
-<text x="899" y="320" font-size="12" fill="#596173" text-anchor="end">選配串接 · 商家授權</text>
-<text x="301" y="342" font-size="13" fill="#282d40">Offer 商品與供應資訊</text>
-<text x="899" y="342" font-size="13" fill="#282d40" text-anchor="end">Order 接單與狀態同步</text>
-<g transform="translate(0 128)"><rect x="288" y="242" width="624" height="120" rx="10" fill="#f4fbfa" stroke="#b7ded7" stroke-dasharray="4 3"/>
+<text x="583" y="320" font-size="12" fill="#596173" text-anchor="end">選配 · 商家授權</text>
+<text x="301" y="342" font-size="13" fill="#282d40">Offer 上架 · Order 接單與狀態同步</text>
+<rect x="604" y="298" width="308" height="60" rx="9" fill="#fff" stroke="#b9a7e8" stroke-dasharray="4 3"/>
+<text x="617" y="320" font-size="14" fill="#6647bf" font-weight="700">電子發票</text>
+<text x="899" y="320" font-size="12" fill="#596173" text-anchor="end">選配 · 商家自行申請</text>
+<text x="617" y="342" font-size="13" fill="#282d40">依收款結果開立</text>
+<g transform="translate(0 128)"><rect x="288" y="242" width="624" height="140" rx="10" fill="#f4fbfa" stroke="#b7ded7" stroke-dasharray="4 3"/>
 <text x="302" y="262" font-size="14" fill="#137d84" text-anchor="start" font-weight="700" >可替換的基礎能力</text>
-<text x="897" y="262" font-size="12" fill="#596173" text-anchor="end"  >依應用需求選配</text>
-<rect x="301" y="273" width="144" height="35" rx="7" fill="#fff" stroke="#cce9e4" />
+<text x="897" y="262" font-size="12" fill="#596173" text-anchor="end"  >由店家選，可以搭配</text>
+<rect x="301" y="273" width="144" height="54" rx="7" fill="#fff" stroke="#cce9e4" />
 <text x="373" y="295" font-size="14" fill="#282d40" text-anchor="middle"  >本機</text>
-<rect x="451" y="273" width="144" height="35" rx="7" fill="#fff" stroke="#cce9e4" />
+<text x="373" y="315" font-size="12" fill="#596173" text-anchor="middle">離線單機作業</text>
+<rect x="451" y="273" width="144" height="54" rx="7" fill="#fff" stroke="#cce9e4" />
 <text x="523" y="295" font-size="14" fill="#282d40" text-anchor="middle"  >區域網路</text>
-<rect x="601" y="273" width="144" height="35" rx="7" fill="#fff" stroke="#cce9e4" />
+<text x="523" y="315" font-size="12" fill="#596173" text-anchor="middle">Wi-Fi 或手機熱點</text>
+<rect x="601" y="273" width="144" height="54" rx="7" fill="#fff" stroke="#cce9e4" />
 <text x="673" y="295" font-size="14" fill="#282d40" text-anchor="middle"  >雲端</text>
-<rect x="751" y="273" width="144" height="35" rx="7" fill="#fff" stroke="#cce9e4" />
+<text x="673" y="315" font-size="12" fill="#596173" text-anchor="middle">客人自己的網路</text>
+<rect x="751" y="273" width="144" height="54" rx="7" fill="#fff" stroke="#cce9e4" />
 <text x="823" y="295" font-size="14" fill="#282d40" text-anchor="middle"  >P2P</text>
-<text x="302" y="330" font-size="14" fill="#137d84" text-anchor="start" font-weight="700" >身分認證 · 傳輸 · 儲存 · 金流</text>
-<text x="302" y="350" font-size="12" fill="#596173" text-anchor="start"  >業務規則一致，基礎能力可各自選配與替換。</text>
-</g></g><g transform="translate(0 159)"><rect x="24" y="396" width="912" height="102" rx="16" fill="#282d40" stroke="#282d40" />
+<text x="823" y="315" font-size="12" fill="#596173" text-anchor="middle">近距交換，例如藍牙</text>
+<text x="302" y="349" font-size="14" fill="#137d84" text-anchor="start" font-weight="700" >身分認證 · 傳輸 · 儲存 · 金流</text>
+<text x="302" y="368" font-size="12" fill="#596173" text-anchor="start"  >不論選哪種使用方式，都能各自替換，交易規則不變。</text>
+</g></g><g transform="translate(0 179)"><rect x="24" y="396" width="912" height="102" rx="16" fill="#282d40" stroke="#282d40" />
 <text x="48" y="423" font-size="12" fill="#98e1d9" text-anchor="start"  letter-spacing="2">01 · PROTOCOL</text>
 <text x="48" y="454" font-size="23" fill="#fff" text-anchor="start" font-weight="700" >共同協定</text>
 <text x="48" y="477" font-size="13" fill="#b9dfda" text-anchor="start"  >交易的共同語言</text>
